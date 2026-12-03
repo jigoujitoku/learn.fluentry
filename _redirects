@@ -1,10 +1,2 @@
-/kurutta-kotoba/api/jisho   https://jisho.org/api/v1/search/words   200!
-/api/jisho                  https://jisho.org/api/v1/search/words   200!
-
-/kurutta-kotoba/css/*       /kurutta-kotoba/public/css/:splat       200
-/kurutta-kotoba/js/*        /kurutta-kotoba/public/js/:splat        200
-/kurutta-kotoba/resources/* /kurutta-kotoba/public/resources/:splat 200
-
-/kurutta-kotoba             /kurutta-kotoba/public/index.html      200
-/kurutta-kotoba/            /kurutta-kotoba/public/index.html      200
-/kurutta-kotoba/*           /kurutta-kotoba/public/:splat          200
+/kurutta-kotoba/api/jisho keyword=:keyword https://jisho.org/api/v1/search/words?keyword=:keyword 200!
+/kurutta-kotoba/api/jisho https://jisho.org/api/v1/search/words 200!

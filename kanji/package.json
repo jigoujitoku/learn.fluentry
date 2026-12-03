@@ -1,0 +1,26 @@
+{
+    "name": "kanji",
+    "version": "1.0.0",
+    "main": "api/server.js",
+    "scripts": {
+        "start": "node api/server.js",
+        "dev": "nodemon api/server.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "better-sqlite3": "^13.2.0",
+        "cors": "^2.8.6",
+        "dotenv": "^18.0.10",
+        "express": "^5.3.0",
+        "fast-xml-parser": "^5.12.1",
+        "pg": "^8.23.1",
+        "serverless-http": "^4.0.0",
+        "wanakana": "^5.3.1"
+    },
+    "devDependencies": {
+        "nodemon": "^3.1.14"
+    },
+    "description": ""
+}

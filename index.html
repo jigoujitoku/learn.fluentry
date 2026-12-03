@@ -1,6 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-58BN9WGP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Fluentry Learn Hub | Research-Backed Language Tools</title>
@@ -45,6 +51,13 @@
       border-bottom: 2px solid var(--border-color);
     }
 
+    .mascot-img {
+      height: 90px;
+      width: auto;
+      margin-bottom: 1rem;
+      display: inline-block;
+    }
+
     .institute-title {
       font-size: 1.1rem;
       font-weight: 800;
@@ -87,6 +100,7 @@
       padding: 1.5rem 2rem;
       max-width: 960px;
       width: 100%;
+      margin-top: 3rem;
       margin-bottom: 3rem;
       box-shadow: 0 4px 12px rgba(0,0,0,0.03);
     }
@@ -151,11 +165,6 @@
       color: #137333;
     }
 
-    .status-dev {
-      background: #fef7e0;
-      color: #b06000;
-    }
-
     .card-title {
       font-size: 1.4rem;
       font-weight: 700;
@@ -211,12 +220,6 @@
       background-color: var(--burgundy-light);
     }
 
-    .btn-disabled {
-      background-color: #e0e0e0;
-      color: #888888;
-      cursor: not-allowed;
-    }
-
     footer {
       margin-top: 4rem;
       text-align: center;
@@ -234,6 +237,7 @@
 
   <!-- Brand Banner -->
   <div class="brand-header">
+    <img src="perapen/perapen%20coffee.svg" alt="Perapen Mascot" class="mascot-img">
     <div class="institute-title">Manchester Institute for East Asian Languages</div>
     <div class="tagline-sub">Fluency Begins Here</div>
     <h1 class="hub-title">Fluentry Learn Hub</h1>
@@ -241,14 +245,6 @@
       Interactive, research-informed digital applications designed to accelerate Japanese and East Asian language acquisition through computational linguistics, corpus analysis, and memory algorithms.
     </p>
   </div>
-
-  <!-- Academic Background Note -->
-  <section class="research-callout">
-    <h3>🎓 Academic Research & Pedagogical Foundation</h3>
-    <p>
-      Each tool in the Learn Hub is developed directly from published empirical research in Computer-Assisted Language Learning (CALL). By combining computational modeling, error analysis of second-language learners, and adaptive algorithms, these applications turn complex linguistic structures into intuitive digital practice.
-    </p>
-  </section>
 
   <!-- Projects Grid -->
   <main class="grid">
@@ -260,7 +256,9 @@
         <h2 class="card-title">Mini Doushi</h2>
         <div class="card-subtitle">ミニ動詞 ・ Japanese Conjugation Trainer</div>
         <p class="card-body">
-          A systematic drill application for mastering Japanese verb and adjective inflections (A1–A2 levels). Designed to build rapid, accurate morphosyntactic recall under classroom and self-study conditions.
+          A systematic drill application for mastering Japanese verb and adjective inflections (A1–A2 levels). 
+          Designed to build rapid, accurate morphosyntactic recall under classroom and self-study conditions.
+          Current version 1.6.
         </p>
         <div class="research-note">
           <strong>Research Base:</strong> Built on error-analysis data collected from university learners to isolate and address common conjugation stumbling blocks <em>(Librenjak et al., MIPRO / CALL)</em>.
@@ -276,7 +274,9 @@
         <h2 class="card-title">Kurutta Kotoba</h2>
         <div class="card-subtitle">狂った言葉 ・ Kanji & Word Puzzle</div>
         <p class="card-body">
-          A fast-paced interactive puzzle game where learners connect kanji, hiragana, and morphological roots under time constraints to reinforce intuitive word formation and vocabulary recognition.
+          A fast-paced interactive puzzle game where learners connect kanji, hiragana, and morphological roots 
+          under time constraints (or at your own pace) to reinforce intuitive word formation and vocabulary recognition.
+          Version 1.02.
         </p>
         <div class="research-note">
           <strong>Research Base:</strong> Integrates native-language mnemonic association and spaced repetition principles <em>(Librenjak, Digital Resources for Learning Japanese)</em>.
@@ -287,21 +287,30 @@
 
     <!-- Kanji Sorter -->
     <article class="card">
-      <span class="status-badge status-dev">In Development</span>
+      <span class="status-badge status-live">Live Tool</span>
       <div>
         <h2 class="card-title">Kanji Sorter</h2>
-        <div class="card-subtitle">漢字ソーター ・ Expert System & Learning Optimizer</div>
+        <div class="card-subtitle">漢字ソーター ・ Kanji Expert System Engine & Learning Optimizer</div>
         <p class="card-body">
-          An adaptive optimization tool that calculates individual character "learning cost" by analyzing stroke complexity, component decomposition, frequency across media, and semantic clusters.
+          An adaptive optimization tool that calculates individual character "learning cost" by analyzing stroke complexity, component decomposition, frequency across media, textbook and JLPT lists. 
+          Design an optimal learning order for your or your student needs using the principle of topological sort - parts before the whole.
         </p>
         <div class="research-note">
           <strong>Research Base:</strong> Based on PhD research introducing an expert system using topological sorting algorithms to determine the most efficient kanji learning sequence <em>(Librenjak, Silva Iaponicarum & EAJS)</em>.
         </div>
       </div>
-      <span class="btn btn-disabled" style="margin-top: 1.5rem;">Coming Soon</span>
+      <a href="/kanji/src" class="btn btn-primary" style="margin-top: 1.5rem;">Launch Kanji Sorter &rarr;</a>
     </article>
 
   </main>
+
+  <!-- Academic Background Note -->
+  <section class="research-callout">
+    <h3>🎓 Academic Research & Pedagogical Foundation</h3>
+    <p>
+      Each tool in the Learn Hub is developed directly from published empirical research in Computer-Assisted Language Learning (CALL). By combining computational modeling, error analysis of second-language learners, and adaptive algorithms, these applications turn complex linguistic structures into intuitive digital practice.
+    </p>
+  </section>
 
   <footer>
     &copy; Fluentry / Manchester Institute for East Asian Languages. Return to <a href="https://fluentry.co.uk">fluentry.co.uk</a>.

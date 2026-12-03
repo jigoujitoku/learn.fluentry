@@ -8,6 +8,7 @@ class MiniDoushiApp {
       showKanji: localStorage.getItem('minidoushi_show_kanji') === 'true',
       mode: 'verbs',
       grammar: 'masu',
+      currentExecutionGrammar: 'masu',
       selectedLessons: new Set(),
       currentWord: null,
       lastWord: null,
@@ -182,7 +183,6 @@ class MiniDoushiApp {
 
       grouped[les].forEach(w => {
         const meaning = w.meaning ? (w.meaning[this.state.lang] || w.meaning.en) : '';
-        
         let mainJp = w.reading;
         let subJp = '';
         if (this.state.showKanji && w.kanji && w.kanji !== w.reading) {
@@ -260,13 +260,49 @@ class MiniDoushiApp {
     return filtered.length > 0 ? filtered : pool;
   }
 
+  getActiveExecutionTarget(selectedFormKey) {
+    const subformMap = (this.state.mode === 'verbs') 
+      ? JapaneseConjugator.VERB_ADVANCED_SUBFORMS 
+      : JapaneseConjugator.ADJ_ADVANCED_SUBFORMS;
+
+    const subforms = subformMap?.[selectedFormKey];
+
+    if (subforms && subforms.length > 0) {
+      const randomSubkey = subforms[Math.floor(Math.random() * subforms.length)];
+      const dict = this.state.i18n[this.state.lang] || {};
+      const label = dict.subform_labels?.[randomSubkey] || randomSubkey;
+
+      return {
+        executionFormKey: randomSubkey,
+        promptLabel: label
+      };
+    }
+
+    const dict = this.state.i18n[this.state.lang] || {};
+    const formsKey = this.state.mode === 'verbs' ? 'verb_forms' : 'adj_forms';
+    const activeForms = dict[formsKey] || {};
+
+    return {
+      executionFormKey: selectedFormKey,
+      promptLabel: activeForms[selectedFormKey] || selectedFormKey
+    };
+  }
+
   updatePromptHeader() {
     const dict = this.state.i18n[this.state.lang] || {};
     const prefix = dict.prompt_conjugate || (this.state.lang === 'hr' ? 'Stavite riječ u sljedeći oblik:' : 'Conjugate word into:');
-    const formsKey = this.state.mode === 'verbs' ? 'verb_forms' : 'adj_forms';
-    const activeForms = dict[formsKey] || {};
-    const label = activeForms[this.state.grammar] || this.state.grammar;
-    
+
+    let label = '';
+    const subLabel = dict.subform_labels?.[this.state.currentExecutionGrammar];
+
+    if (subLabel) {
+      label = subLabel;
+    } else {
+      const formsKey = this.state.mode === 'verbs' ? 'verb_forms' : 'adj_forms';
+      const activeForms = dict[formsKey] || {};
+      label = activeForms[this.state.grammar] || this.state.grammar;
+    }
+
     document.getElementById('prompt-instruction').innerText = `${prefix} ${label}`;
   }
 
@@ -293,7 +329,12 @@ class MiniDoushiApp {
     const picked = candidatePool[Math.floor(Math.random() * candidatePool.length)];
     this.state.currentWord = picked;
     this.state.lastWord = picked;
-    this.state.currentAnswer = JapaneseConjugator.conjugate(this.state.currentWord, this.state.grammar);
+
+    // Resolve sub-form target (randomized for advanced grammar points)
+    const activeTarget = this.getActiveExecutionTarget(this.state.grammar);
+    this.state.currentExecutionGrammar = activeTarget.executionFormKey;
+
+    this.state.currentAnswer = JapaneseConjugator.conjugate(this.state.currentWord, this.state.currentExecutionGrammar);
 
     this.updateWordDisplay();
 
@@ -388,13 +429,13 @@ class MiniDoushiApp {
 
     const meaningObj = this.state.currentWord.meaning;
     const meaningText = meaningObj ? (meaningObj[this.state.lang] || meaningObj.en || '') : '';
-    
-    const dict = this.state.i18n[this.state.lang] || {};
-    const formsKey = this.state.mode === 'verbs' ? 'verb_forms' : 'adj_forms';
-    const activeForms = dict[formsKey] || {};
-    const formLabel = activeForms[this.state.grammar] || this.state.grammar;
 
-    // Sprečavanje dupliciranja uzastopno istih pogrešaka
+    const dict = this.state.i18n[this.state.lang] || {};
+    const formLabel = dict.subform_labels?.[this.state.currentExecutionGrammar] || 
+                      dict.verb_forms?.[this.state.grammar] || 
+                      dict.adj_forms?.[this.state.grammar] || 
+                      this.state.grammar;
+
     if (this.state.mistakes.length > 0) {
       const lastMistake = this.state.mistakes[0];
       if (
@@ -441,8 +482,8 @@ class MiniDoushiApp {
       html += `
         <div class="mistake-card">
           <div>
-            <span class="mistake-prompt-title">${m.word}</span> 
-            ${m.meaning ? `(${m.meaning})` : ''} 
+            <span class="mistake-prompt-title">${m.word}</span>
+            ${m.meaning ? `(${m.meaning})` : ''}
             <span class="mistake-prompt-form">➔ ${m.form}</span>
           </div>
           <div class="mistake-details">
@@ -511,8 +552,7 @@ class MiniDoushiApp {
     const toggleBtn = document.getElementById('btn-toggle-dictionary');
     if (toggleBtn) {
       toggleBtn.innerText = this.state.isDictExpanded 
-        ? (dict.btn_hide || 'Sakrij ▲')
-        : (dict.btn_show || 'Prikaži ▼');
+        ? (dict.btn_hide || 'Sakrij ▲') : (dict.btn_show || 'Prikaži ▼');
     }
 
     const dropdownLabel = document.getElementById('lbl-lessons-dropdown');

@@ -1,63 +1,70 @@
 document.addEventListener('DOMContentLoaded', () => {
-
   const I18N = {
     en: {
-      navHelp: "❓ How to Play",
-      navAbout: "ℹ️ About",
+      navHelp: "How to Play",
+      navAbout: "About",
+      navDaily: "Daily Challenge",
       selectionLabel: "Current Selection",
       btnSubmit: "Submit Word",
       btnReset: "Clear",
-      timerTitle: "⏱️ Time Remaining",
+      timerTitle: "Time Remaining",
       timerHint: "Click tile board or press Space to Start/Pause",
       timerPaused: "PAUSED",
       timerRunning: "RUNNING",
       timerFinished: "FINISHED",
-      dictTitle: "📖 Jisho Definition",
+      dictTitle: "Jisho Definition",
       dictDefault: "Press Space or tap the timer to start, select tiles to form words, and press Enter to submit.",
       dictNotFound: "Meaning not found in Jisho dictionary.",
-      foundTitle: "✨ Found Vocabulary",
-      btnAnki: "📋 Copy for Anki",
-      emptyWords: "No words found yet. Combine tiles on the board and submit!",
+      foundTitle: "Found Vocabulary",
+      btnAnki: "Copy for Anki",
+      emptyWords: "No words found yet. Combine tiles on the board and submit.",
       helpTitle: "How to Play | Kurutta Kotoba",
       helpBody: "1. Press Space or tap the timer/board to start the 3-minute game clock.\n\n" +
-                "2. Click/tap letter tiles to select them (highlighted green) and form valid words.\n\n" +
-                "3. Press Enter or click 'Submit Word' to check your word against the dictionary.\n\n" +
-                "4. Use Esc or 'Clear' to deselect tiles.\n\n" +
-                "5. Switch modes anytime (Kanji, Hiragana, English) or press F5 for a fresh tile set.\n\n" +
-                "6. Click 'Copy for Anki' to export all discovered words with meanings directly to your clipboard!",
+                "2. Select letter tiles to form words and press Enter or 'Submit Word'.\n\n" +
+                "3. SCORING SYSTEM:\n" +
+                "   • Base: Word Length × 100 pts\n" +
+                "   • Length Bonus: 3 tiles = 1.5× | 4+ tiles = 2.0×\n" +
+                "   • Streak Multiplier: 2 words = 1.2× | 3 words = 1.5× | 5+ words = 2.0×\n" +
+                "   • Speed Bonus: Up to 1.5× based on remaining time on the clock!\n\n" +
+                "4. Click 'Copy for Anki' to export discovered words directly to clipboard.\n\n" +
+                "5. Click 'Daily Challenge' for a deterministic daily board seed shared by all players today.",
       aboutTitle: "About Kurutta Kotoba | Fluentry Learn Hub",
       aboutBody: "Kurutta Kotoba (狂った言葉 - 'Crazy Words') is an interactive Japanese vocabulary puzzle game originally created in 2016 by Memazija.\n\n" +
                  "Re-engineered as part of the Fluentry Learn Hub (learn.fluentry.co.uk), this web app helps learners build Japanese kanji intuition, expand active vocabulary, and study effectively through instant Jisho dictionary definitions and Anki flashcard exports.\n\n" +
-                 "Powered by the Jisho.org API. Dedicated to language learners worldwide!"
+                 "Powered by the Jisho.org API. Dedicated to language learners worldwide."
     },
     hr: {
-      navHelp: "❓ Uputa za igru",
-      navAbout: "ℹ️ O aplikaciji",
+      navHelp: "Uputa za igru",
+      navAbout: "O aplikaciji",
+      navDaily: "Dnevni Izazov",
       selectionLabel: "Trenutni odabir",
       btnSubmit: "Predaj riječ",
       btnReset: "Poništi",
-      timerTitle: "⏱️ Preostalo vrijeme",
+      timerTitle: "Preostalo vrijeme",
       timerHint: "Klikni na ploču ili pritisni Razmak za pokretanje/pauzu",
       timerPaused: "PAUZIRANO",
       timerRunning: "U TIJEKU",
       timerFinished: "ISTEKLO",
-      dictTitle: "📖 Jisho Definicija",
+      dictTitle: "Jisho Definicija",
       dictDefault: "Pritisnite Razmak ili tajmer za početak, odaberite slova na ploči i pritisnite Enter za predaju.",
       dictNotFound: "Značenje nije pronađeno u Jisho rječniku.",
-      foundTitle: "✨ Pronađeni vokabular",
-      btnAnki: "📋 Kopiraj za Anki",
-      emptyWords: "Još nema pronađenih riječi. Složite riječ na ploči i predajte je!",
+      foundTitle: "Pronađeni vokabular",
+      btnAnki: "Kopiraj za Anki",
+      emptyWords: "Još nema pronađenih riječi. Složite riječ na ploči i predajte je.",
       helpTitle: "Uputa za igru | Kurutta Kotoba",
       helpBody: "1. Pokrenite mjerač vremena (3 min) pritiskom na razmak ili klikom na mjerač.\n\n" +
-                "2. Odaberite slova ili kanjije klikom (označeni zeleno) i složite što više riječi.\n\n" +
-                "3. Pritisnite Enter ili 'Predaj riječ' za provjeru u rječniku.\n\n" +
-                "4. Poništite odabir pritiskom na Esc ili gumb 'Poništi'.\n\n" +
-                "5. Promijenite način rada (Kanji, Hiragana, English) ili pritisnite F5 za novu ploču.\n\n" +
-                "6. Kliknite 'Kopiraj za Anki' za izvoz svih pronađenih riječi sa značenjima!",
+                "2. Odaberite slova ili kanjije klikom i složite što više riječi.\n\n" +
+                "3. BODOVANJE:\n" +
+                "   • Osnova: Duljina × 100 bodova\n" +
+                "   • Bonus na duljinu: 3 slova = 1.5× | 4+ slova = 2.0×\n" +
+                "   • Množitelj niza: 2 riječi = 1.2× | 3 riječi = 1.5× | 5+ riječi = 2.0×\n" +
+                "   • Bonus na brzinu: Do 1.5× ovisno o preostalom vremenu!\n\n" +
+                "4. Kliknite 'Kopiraj za Anki' za izvoz svih pronađenih riječi sa značenjima.\n\n" +
+                "5. Kliknite 'Dnevni Izazov' za dnevnu ploču koju danas dijele svi igrači.",
       aboutTitle: "O aplikaciji Kurutta Kotoba | Fluentry Learn Hub",
       aboutBody: "Kurutta Kotoba (狂った言葉 - 'Lude riječi') je igra slaganja riječi iz kanjija i slova, originalno nastala 2016. godine (autor Memazija).\n\n" +
                  "Danas je dio Fluentry Learn Hub platforme (learn.fluentry.co.uk), moderna web aplikacija razvijena za jačanje intuicije o kanjijima, širenje vokabulara i lagan izvoz kartica u Anki.\n\n" +
-                 "Aplikacija koristi Jisho.org API. Besplatno za sve učenje japanskog!"
+                 "Aplikacija koristi Jisho.org API. Besplatno za sve učenje japanskog."
     }
   };
 
@@ -66,11 +73,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const LANG_CONFIG = {
     0: { dicName: 'resources/letters_kanji', checkDicName: 'resources/dictionary_jap.txt' },
-    1: { dicName: 'resources/letters_eng',   checkDicName: 'resources/dictionary_eng.txt' },
-    2: { dicName: 'resources/letters_hira',  checkDicName: 'resources/dictionary_jap.txt' }
+    1: { dicName: 'resources/letters_eng', checkDicName: 'resources/dictionary_eng.txt' },
+    2: { dicName: 'resources/letters_hira', checkDicName: 'resources/dictionary_jap.txt' }
   };
-  
+
   let currentMode = 0;
+  let isDailyMode = false;
 
   const btnSubmit = document.getElementById('btn-submit');
   const btnReset = document.getElementById('btn-reset');
@@ -79,6 +87,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const langEng = document.getElementById('lang-eng');
   const btnHelpUputa = document.getElementById('btn-help-uputa');
   const btnHelpAbout = document.getElementById('btn-help-about');
+  const btnDaily = document.getElementById('btn-daily');
+  const btnGiveUp = document.getElementById('btn-give-up');
   const helpModal = document.getElementById('help-modal');
   const modalClose = document.getElementById('modal-close');
   const modalTitle = document.getElementById('modal-title');
@@ -103,9 +113,14 @@ document.addEventListener('DOMContentLoaded', () => {
       const dict = I18N[window.currentUiLang];
       if (timerPanel) timerPanel.classList.remove('running');
       if (timerStateBadge) timerStateBadge.textContent = dict.timerFinished;
-      alert(window.currentUiLang === 'hr' ? 'Vrijeme je isteklo!' : 'Time is up!');
+      
+      if (window.boardManager) {
+        window.boardManager.showGameOverSummary();
+      }
     }
   });
+
+  window.gameTimer = timer;
 
   function setUiLanguage(lang) {
     window.currentUiLang = lang;
@@ -137,8 +152,10 @@ document.addEventListener('DOMContentLoaded', () => {
   if (uiLangEn) uiLangEn.addEventListener('click', () => setUiLanguage('en'));
   if (uiLangHr) uiLangHr.addEventListener('click', () => setUiLanguage('hr'));
 
-  async function startGame(modeCode = 0) {
+  async function startGame(modeCode = 0, daily = false) {
     currentMode = modeCode;
+    isDailyMode = daily;
+
     window.boardManager.currentLanguage = modeCode;
     window.dictionaryManager.resetState();
     window.jishoGetter.resetState();
@@ -149,17 +166,18 @@ document.addEventListener('DOMContentLoaded', () => {
       if (btn) btn.classList.toggle('active', targetMode === modeCode);
     });
 
+    if (btnDaily) btnDaily.classList.toggle('active', isDailyMode);
+
     const config = LANG_CONFIG[modeCode] || LANG_CONFIG[0];
     await window.dictionaryManager.setCheckDictionary(config.checkDicName);
-    
-    // Attempt loading file with and without .txt extension
+
     let diceLines = await window.dictionaryManager.loadFile(config.dicName);
     if (diceLines.length === 0 && !config.dicName.endsWith('.txt')) {
       diceLines = await window.dictionaryManager.loadFile(config.dicName + '.txt');
     }
 
     if (diceLines.length > 0) {
-      const tiles = window.dictionaryManager.generateBoardTiles(diceLines, 4);
+      const tiles = window.dictionaryManager.generateBoardTiles(diceLines, 4, isDailyMode, modeCode);
       window.boardManager.renderBoard(tiles);
     }
 
@@ -170,9 +188,26 @@ document.addEventListener('DOMContentLoaded', () => {
   if (btnSubmit) btnSubmit.addEventListener('click', () => window.boardManager.submitWord());
   if (btnReset) btnReset.addEventListener('click', () => window.boardManager.clearSelection());
 
-  if (langKanji) langKanji.addEventListener('click', () => startGame(0));
-  if (langHira) langHira.addEventListener('click', () => startGame(2));
-  if (langEng) langEng.addEventListener('click', () => startGame(1));
+  if (langKanji) langKanji.addEventListener('click', () => startGame(0, false));
+  if (langHira) langHira.addEventListener('click', () => startGame(2, false));
+  if (langEng) langEng.addEventListener('click', () => startGame(1, false));
+
+  if (btnDaily) {
+    btnDaily.addEventListener('click', () => startGame(currentMode, true));
+  }
+
+  if (btnGiveUp) {
+    btnGiveUp.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (confirm(window.currentUiLang === 'hr' ? 'Želite li završiti igru i vidjeti sažetak?' : 'End game now and view your summary?')) {
+        timer.pause();
+        if (timerStateBadge) timerStateBadge.textContent = I18N[window.currentUiLang].timerFinished;
+        if (window.boardManager) {
+          window.boardManager.showGameOverSummary();
+        }
+      }
+    });
+  }
 
   if (btnHelpUputa) {
     btnHelpUputa.addEventListener('click', () => {
@@ -200,6 +235,23 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  const gameoverModal = document.getElementById('gameover-modal');
+  const gameoverClose = document.getElementById('gameover-close');
+  const btnPlayAgain = document.getElementById('btn-play-again');
+
+  if (gameoverClose) {
+    gameoverClose.addEventListener('click', () => {
+      if (gameoverModal) gameoverModal.classList.add('hidden');
+    });
+  }
+
+  if (btnPlayAgain) {
+    btnPlayAgain.addEventListener('click', () => {
+      if (gameoverModal) gameoverModal.classList.add('hidden');
+      startGame(currentMode, isDailyMode);
+    });
+  }
+
   if (timerPanel) {
     timerPanel.addEventListener('click', () => timer.togglePause());
   }
@@ -222,10 +274,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (e.code === 'F5') {
       e.preventDefault();
-      startGame(currentMode);
+      startGame(currentMode, false);
     }
   });
 
   setUiLanguage('en');
-  startGame(0);
+  startGame(0, false);
 });

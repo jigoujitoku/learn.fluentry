@@ -1,0 +1,543 @@
+{
+    "1": {
+      "masu": {
+        "japanese": "明日学校に行きます。",
+        "furigana": "<ruby>明日<rt>あした</rt></ruby><ruby>学校<rt>がっこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>きます。",
+        "translation": { "en": "I will go to school tomorrow.", "hr": "Sutra idem u školu." }
+      },
+      "masu_neg": {
+        "japanese": "今日はどこにも行きません。",
+        "furigana": "<ruby>今日<rt>きょう</rt></ruby>はどこにも<ruby>行<rt>い</rt></ruby>きません。",
+        "translation": { "en": "I am not going anywhere today.", "hr": "Danas ne idem nikamo." }
+      },
+      "masu_past": {
+        "japanese": "昨日京都に行きました。",
+        "furigana": "<ruby>昨日<rt>きのう</rt></ruby><ruby>京都<rt>きょうと</rt></ruby>に<ruby>行<rt>い</rt></ruby>きました。",
+        "translation": { "en": "I went to Kyoto yesterday.", "hr": "Jučer sam išao u Kyoto." }
+      },
+      "masu_past_neg": {
+        "japanese": "どこにも行きませんでした。",
+        "furigana": "どこにも<ruby>行<rt>い</rt></ruby>きませんでした。",
+        "translation": { "en": "I didn't go anywhere.", "hr": "Nisam išao nikamo." }
+      },
+      "te": {
+        "japanese": "図書館に行って勉強します。",
+        "furigana": "<ruby>図書館<rt>としょかん</rt></ruby>に<ruby>行<rt>い</rt></ruby>って<ruby>勉強<rt>べんきょう</rt></ruby>します。",
+        "translation": { "en": "I will go to the library and study.", "hr": "Otići ću u knjižnicu i učiti." }
+      },
+      "kudasai": {
+        "japanese": "あっちに行ってください。",
+        "furigana": "あっちに<ruby>行<rt>い</rt></ruby>ってください。",
+        "translation": { "en": "Please go over there.", "hr": "Molim vas idite tamo." }
+      },
+      "negative_te": {
+        "japanese": "行かなくていいです。",
+        "furigana": "<ruby>行<rt>い</rt></ruby>かなくていいです。",
+        "translation": { "en": "You don't have to go.", "hr": "Ne morate ići." }
+      },
+      "short": {
+        "japanese": "明日学校に行く。",
+        "furigana": "<ruby>明日<rt>あした</rt></ruby><ruby>学校<rt>がっこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>く。",
+        "translation": { "en": "I'm going to school tomorrow.", "hr": "Idem u školu sutra." }
+      },
+      "nai": {
+        "japanese": "今日は行かない。",
+        "furigana": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>行<rt>い</rt></ruby>かない。",
+        "translation": { "en": "I won't go today.", "hr": "Danas ne idem." }
+      },
+      "ta": {
+        "japanese": "昨日映画館に行った。",
+        "furigana": "<ruby>昨日<rt>きのう</rt></ruby><ruby>映画館<rt>えいがかん</rt></ruby>に<ruby>行<rt>い</rt></ruby>った。",
+        "translation": { "en": "I went to the cinema yesterday.", "hr": "Jučer sam išao u kino." }
+      },
+      "short_past_neg": {
+        "japanese": "パーティーに行かなかった。",
+        "furigana": "パーティーに<ruby>行<rt>い</rt></ruby>かなかった。",
+        "translation": { "en": "I didn't go to the party.", "hr": "Nisam išao na zabavu." }
+      },
+      "tai": {
+        "japanese": "日本に行きたいです。",
+        "furigana": "<ruby>日本<rt>にほん</rt></ruby>に<ruby>行<rt>い</rt></ruby>きたいです。",
+        "translation": { "en": "I want to go to Japan.", "hr": "Želim ići u Japan." }
+      },
+      "tai_neg": {
+        "japanese": "行きたくないです。",
+        "furigana": "<ruby>行<rt>い</rt></ruby>きたくないです。",
+        "translation": { "en": "I don't want to go.", "hr": "Ne želim ići." }
+      },
+      "tai_past": {
+        "japanese": "海に行きたかった。",
+        "furigana": "<ruby>海<rt>うみ</rt></ruby>に<ruby>行<rt>い</rt></ruby>きたかった。",
+        "translation": { "en": "I wanted to go to the sea.", "hr": "Htio sam ići na more." }
+      },
+      "tai_past_neg": {
+        "japanese": "行きたくなかった。",
+        "furigana": "<ruby>行<rt>い</rt></ruby>きたくなかった。",
+        "translation": { "en": "I didn't want to go.", "hr": "Nisam htio ići." }
+      },
+      "sugiru": {
+        "japanese": "遠くへ行きすぎる。",
+        "furigana": "<ruby>遠<rt>とお</rt></ruby>くへ<ruby>行<rt>い</rt></ruby>きすぎる。",
+        "translation": { "en": "To go too far.", "hr": "Otići predaleko." }
+      },
+      "sugiru_masu": {
+        "japanese": "遠くへ行きすぎます。",
+        "furigana": "<ruby>遠<rt>とお</rt></ruby>くへ<ruby>行<rt>い</rt></ruby>きすぎます。",
+        "translation": { "en": "I go too far.", "hr": "Idem predaleko." }
+      },
+      "sugiru_neg": {
+        "japanese": "行きすぎないでください。",
+        "furigana": "<ruby>行<rt>い</rt></ruby>きすぎないでください。",
+        "translation": { "en": "Please don't go too far.", "hr": "Nemojte ići predaleko." }
+      },
+      "sugiru_past": {
+        "japanese": "行きすぎた。",
+        "furigana": "<ruby>行<rt>い</rt></ruby>きすぎた。",
+        "translation": { "en": "I went too far.", "hr": "Otišao sam predaleko." }
+      },
+      "sugiru_past_neg": {
+        "japanese": "行きすぎなかった。",
+        "furigana": "<ruby>行<rt>い</rt></ruby>きすぎなかった。",
+        "translation": { "en": "I didn't go too far.", "hr": "Nisam otišao predaleko." }
+      },
+      "potential": {
+        "japanese": "一人で行けます。",
+        "furigana": "<ruby>一人<rt>ひとり</rt></ruby>で<ruby>行<rt>い</rt></ruby>けます。",
+        "translation": { "en": "I can go alone.", "hr": "Mogu ići sam." }
+      },
+      "potential_masu": {
+        "japanese": "明日行けます。",
+        "furigana": "<ruby>明日<rt>あした</rt></ruby><ruby>行<rt>い</rt></ruby>けます。",
+        "translation": { "en": "I can go tomorrow.", "hr": "Mogu ići sutra." }
+      },
+      "potential_neg": {
+        "japanese": "今日は行けません。",
+        "furigana": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>行<rt>い</rt></ruby>けません。",
+        "translation": { "en": "I cannot go today.", "hr": "Ne mogu ići danas." }
+      },
+      "potential_past": {
+        "japanese": "昨日行けた。",
+        "furigana": "<ruby>昨日<rt>きのう</rt></ruby><ruby>行<rt>い</rt></ruby>けた。",
+        "translation": { "en": "I was able to go yesterday.", "hr": "Mogao sam ići jučer." }
+      },
+      "potential_past_neg": {
+        "japanese": "行けなかった。",
+        "furigana": "<ruby>行<rt>い</rt></ruby>けなかった。",
+        "translation": { "en": "I wasn't able to go.", "hr": "Nisam mogao ići." }
+      },
+      "volitional": {
+        "japanese": "一緒に行こう！",
+        "furigana": "<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>行<rt>い</rt></ruby>こう！",
+        "translation": { "en": "Let's go together!", "hr": "Idemo zajedno!" }
+      },
+      "volitional_polite": {
+        "japanese": "一緒に行きましょう。",
+        "furigana": "<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>行<rt>い</rt></ruby>きましょう。",
+        "translation": { "en": "Let's go together.", "hr": "Hajdemo zajedno." }
+      },
+      "passive": {
+        "japanese": "行かれる。",
+        "furigana": "<ruby>行<rt>い</rt></ruby>かれる。",
+        "translation": { "en": "To be gone to.", "hr": "Biti obišao/posjećen." }
+      },
+      "passive_masu": {
+        "japanese": "行かれます。",
+        "furigana": "<ruby>行<rt>い</rt></ruby>かれます。",
+        "translation": { "en": "Is gone to (honorific/passive).", "hr": "Ide se." }
+      },
+      "passive_neg": {
+        "japanese": "行かれない。",
+        "furigana": "<ruby>行<rt>い</rt></ruby>かれない。",
+        "translation": { "en": "Not gone to.", "hr": "Ne ide se." }
+      },
+      "passive_past": {
+        "japanese": "行かれた。",
+        "furigana": "<ruby>行<rt>い</rt></ruby>かれた。",
+        "translation": { "en": "Was gone to.", "hr": "Išlo se." }
+      },
+      "passive_past_neg": {
+        "japanese": "行かれなかった。",
+        "furigana": "<ruby>行<rt>い</rt></ruby>かれなかった。",
+        "translation": { "en": "Was not gone to.", "hr": "Nije se išlo." }
+      },
+      "causative": {
+        "japanese": "子供を学校に行かせる。",
+        "furigana": "<ruby>子供<rt>こども</rt></ruby>を<ruby>学校<rt>がっこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>かせる。",
+        "translation": { "en": "Make the child go to school.", "hr": "Pustiti dijete u školu." }
+      },
+      "causative_masu": {
+        "japanese": "行かせます。",
+        "furigana": "<ruby>行<rt>い</rt></ruby>かせます。",
+        "translation": { "en": "Will make go.", "hr": "Pustit ću da ide." }
+      },
+      "causative_neg": {
+        "japanese": "行かせない。",
+        "furigana": "<ruby>行<rt>い</rt></ruby>かせない。",
+        "translation": { "en": "Will not let go.", "hr": "Neću pustiti da ide." }
+      },
+      "causative_past": {
+        "japanese": "行かせた。",
+        "furigana": "<ruby>行<rt>い</rt></ruby>かせた。",
+        "translation": { "en": "Made go.", "hr": "Pustio da ide." }
+      },
+      "causative_past_neg": {
+        "japanese": "行かせなかった。",
+        "furigana": "<ruby>行<rt>い</rt></ruby>かせなかった。",
+        "translation": { "en": "Didn't let go.", "hr": "Nisam pustio da ide." }
+      },
+      "causative_passive": {
+        "japanese": "買いに行かされる。",
+        "furigana": "<ruby>買<rt>か</rt></ruby>いに<ruby>行<rt>い</rt></ruby>かされる。",
+        "translation": { "en": "Forced to go buy.", "hr": "Prisiljen ići u kupovinu." }
+      },
+      "causative_passive_masu": {
+        "japanese": "行かされます。",
+        "furigana": "<ruby>行<rt>い</rt></ruby>かされます。",
+        "translation": { "en": "I am made to go.", "hr": "Prisiljen sam ići." }
+      },
+      "causative_passive_neg": {
+        "japanese": "行かされない。",
+        "furigana": "<ruby>行<rt>い</rt></ruby>かされない。",
+        "translation": { "en": "I am not made to go.", "hr": "Nisam prisiljen ići." }
+      },
+      "causative_passive_past": {
+        "japanese": "行かされた。",
+        "furigana": "<ruby>行<rt>い</rt></ruby>かされた。",
+        "translation": { "en": "Was forced to go.", "hr": "Bio sam prisiljen ići." }
+      },
+      "causative_passive_past_neg": {
+        "japanese": "行かされなかった。",
+        "furigana": "<ruby>行<rt>い</rt></ruby>かされなかった。",
+        "translation": { "en": "Was not forced to go.", "hr": "Nisam bio prisiljen ići." }
+      }
+    },
+    "2": {
+      "masu": {
+        "japanese": "六時にうちに帰ります。",
+        "furigana": "<ruby>六時<rt>ろくじ</rt></ruby>にうちに<ruby>帰<rt>かえ</rt></ruby>ります。",
+        "translation": { "en": "I return home at six o'clock.", "hr": "Vraćam se kući u šest sati." }
+      },
+      "masu_neg": {
+        "japanese": "今夜は帰りません。",
+        "furigana": "<ruby>今夜<rt>こんや</rt></ruby>は<ruby>帰<rt>かえ</rt></ruby>りません。",
+        "translation": { "en": "I am not returning home tonight.", "hr": "Večeras se ne vraćam kući." }
+      },
+      "masu_past": {
+        "japanese": "昨日七時に帰りました。",
+        "furigana": "<ruby>昨日<rt>きのう</rt></ruby><ruby>七時<rt>しちじ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>りました。",
+        "translation": { "en": "I returned home at seven yesterday.", "hr": "Jučer sam se vratio kući u sedam." }
+      },
+      "masu_past_neg": {
+        "japanese": "昨日は帰りませんでした。",
+        "furigana": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>帰<rt>かえ</rt></ruby>りませんでした。",
+        "translation": { "en": "I didn't return home yesterday.", "hr": "Jučer se nisam vratio kući." }
+      },
+      "te": {
+        "japanese": "うちに帰って、夕食を食べます。",
+        "furigana": "うちに<ruby>帰<rt>かえ</rt></ruby>って、<ruby>夕食<rt>ゆうしょく</rt></ruby>を<ruby>食<rt>た</rt></ruby>べます。",
+        "translation": { "en": "I will return home and eat dinner.", "hr": "Vratit ću se kući i pojesti večeru." }
+      },
+      "kudasai": {
+        "japanese": "早く帰ってください。",
+        "furigana": "<ruby>早<rt>はや</rt></ruby>く<ruby>帰<rt>かえ</rt></ruby>ってください。",
+        "translation": { "en": "Please go home early.", "hr": "Molim vas vratite se rano kući." }
+      },
+      "negative_te": {
+        "japanese": "帰らなくていいです。",
+        "furigana": "<ruby>帰<rt>かえ</rt></ruby>らなくていいです。",
+        "translation": { "en": "You don't need to go home.", "hr": "Ne morate se vraćati kući." }
+      },
+      "short": {
+        "japanese": "もう帰る。",
+        "furigana": "もう<ruby>帰<rt>かえ</rt></ruby>る。",
+        "translation": { "en": "I'm going home now.", "hr": "Idem sada kući." }
+      },
+      "nai": {
+        "japanese": "今日は帰らない。",
+        "furigana": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>帰<rt>かえ</rt></ruby>らない。",
+        "translation": { "en": "I won't go home today.", "hr": "Danas se ne vraćam kući." }
+      },
+      "ta": {
+        "japanese": "昨日早く帰った。",
+        "furigana": "<ruby>昨日<rt>きのう</rt></ruby><ruby>早<rt>はや</rt></ruby>く<ruby>帰<rt>かえ</rt></ruby>った。",
+        "translation": { "en": "I returned home early yesterday.", "hr": "Jučer sam se rano vratio kući." }
+      },
+      "short_past_neg": {
+        "japanese": "まだ帰らなかった。",
+        "furigana": "まだ<ruby>帰<rt>かえ</rt></ruby>らなかった。",
+        "translation": { "en": "I hadn't returned home yet.", "hr": "Još se nisam vratio kući." }
+      },
+      "tai": {
+        "japanese": "早くうちに帰りたいです。",
+        "furigana": "<ruby>早<rt>はや</rt></ruby>くうちに<ruby>帰<rt>かえ</rt></ruby>りたいです。",
+        "translation": { "en": "I want to return home early.", "hr": "Želim se rano vratiti kući." }
+      },
+      "tai_neg": {
+        "japanese": "まだ帰りたいです。",
+        "furigana": "まだ<ruby>帰<rt>かえ</rt></ruby>りたくないです。",
+        "translation": { "en": "I don't want to go home yet.", "hr": "Još se ne želim vratiti kući." }
+      },
+      "tai_past": {
+        "japanese": "早く帰りたかった。",
+        "furigana": "<ruby>早<rt>はや</rt></ruby>く<ruby>帰<rt>かえ</rt></ruby>りたかった。",
+        "translation": { "en": "I wanted to go home early.", "hr": "Htio sam se rano vratiti kući." }
+      },
+      "tai_past_neg": {
+        "japanese": "帰りたくなかった。",
+        "furigana": "<ruby>帰<rt>かえ</rt></ruby>りたくなかった。",
+        "translation": { "en": "I didn't want to go home.", "hr": "Nisam se htio vratiti kući." }
+      },
+      "potential": {
+        "japanese": "バスで帰れます。",
+        "furigana": "バスで<ruby>帰<rt>かえ</rt></ruby>れます。",
+        "translation": { "en": "I can go home by bus.", "hr": "Mogu se vratiti kući autobusom." }
+      },
+      "potential_neg": {
+        "japanese": "終電がないから帰れません。",
+        "furigana": "<ruby>終電<rt>しゅうでん</rt></ruby>がないから<ruby>帰<rt>かえ</rt></ruby>れません。",
+        "translation": { "en": "I can't go home because there's no last train.", "hr": "Ne mogu se vratiti jer nema zadnjeg vlaka." }
+      },
+      "volitional": {
+        "japanese": "そろそろ帰ろう。",
+        "furigana": "そろそろ<ruby>帰<rt>かえ</rt></ruby>ろう。",
+        "translation": { "en": "Let me head home soon.", "hr": "Hajdemo polako kući." }
+      },
+      "volitional_polite": {
+        "japanese": "一緒に帰りましょう。",
+        "furigana": "<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>りましょう。",
+        "translation": { "en": "Let me go home together.", "hr": "Vratimo se zajedno kući." }
+      }
+    },
+    "3": {
+      "masu": {
+        "japanese": "毎日音楽を聞きます。",
+        "furigana": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>音楽<rt>おんがく</rt></ruby>を<ruby>聞<rt>き</rt></ruby>きます。",
+        "translation": { "en": "I listen to music every day.", "hr": "Slušam glazbu svaki dan." }
+      },
+      "masu_neg": {
+        "japanese": "ラジオを聞きません。",
+        "furigana": "ラジオを<ruby>聞<rt>き</rt></ruby>きません。",
+        "translation": { "en": "I don't listen to the radio.", "hr": "Ne slušam radio." }
+      },
+      "masu_past": {
+        "japanese": "いい曲を聞きました。",
+        "furigana": "いい<ruby>曲<rt>きょく</rt></ruby>を<ruby>聞<rt>き</rt></ruby>きました。",
+        "translation": { "en": "I listened to a good song.", "hr": "Poslušao sam dobru pjesmu." }
+      },
+      "te": {
+        "japanese": "音楽を聞いてリラックスします。",
+        "furigana": "<ruby>音楽<rt>おんがく</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いてリラックスします。",
+        "translation": { "en": "I listen to music and relax.", "hr": "Slušam glazbu i opuštam se." }
+      },
+      "kudasai": {
+        "japanese": "よく聞いてください。",
+        "furigana": "よく<ruby>聞<rt>き</rt></ruby>いてください。",
+        "translation": { "en": "Please listen carefully.", "hr": "Molim vas pažljivo slušajte." }
+      },
+      "tai": {
+        "japanese": "新しいCDを聞きたいです。",
+        "furigana": "<ruby>新<rt>あたら</rt></ruby>しいCDを<ruby>聞<rt>き</rt></ruby>きたいです。",
+        "translation": { "en": "I want to listen to a new CD.", "hr": "Želim poslušati novi CD." }
+      },
+      "potential": {
+        "japanese": "ここから音を聞けます。",
+        "furigana": "ここから<ruby>音<rt>おと</rt></ruby>を<ruby>聞<rt>き</rt></ruby>けます。",
+        "translation": { "en": "I can hear the sound from here.", "hr": "Mogu čuti zvuk odavde." }
+      }
+    },
+    "4": {
+      "masu": {
+        "japanese": "喫茶店でお茶を飲みます。",
+        "furigana": "<ruby>喫茶店<rt>きっさてん</rt></ruby>でお<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みます。",
+        "translation": { "en": "I drink tea at the coffee shop.", "hr": "Pijem čaj u kafiću." }
+      },
+      "masu_neg": {
+        "japanese": "お酒は飲みません。",
+        "furigana": "お<ruby>酒<rt>さけ</rt></ruby>は<ruby>飲<rt>の</rt></ruby>みません。",
+        "translation": { "en": "I do not drink alcohol.", "hr": "Ne pijem alkohol." }
+      },
+      "masu_past": {
+        "japanese": "冷たい水を飲みました。",
+        "furigana": "<ruby>冷<rt>つめ</rt></ruby>たい<ruby>水<rt>みず</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みました。",
+        "translation": { "en": "I drank cold water.", "hr": "Popio sam hladnu vodu." }
+      },
+      "kudasai": {
+        "japanese": "薬を飲んでください。",
+        "furigana": "<ruby>薬<rt>くすり</rt></ruby>を<ruby>飲<rt>の</rt></ruby>んでください。",
+        "translation": { "en": "Please take medicine.", "hr": "Molim vas popijte lijek." }
+      },
+      "tai": {
+        "japanese": "冷たいジュースを飲みたいです。",
+        "furigana": "<ruby>冷<rt>つめ</rt></ruby>たいジュースを<ruby>飲<rt>の</rt></ruby>みたいです。",
+        "translation": { "en": "I want to drink cold juice.", "hr": "Želim popiti hladni sok." }
+      }
+    },
+    "5": {
+      "masu": {
+        "japanese": "友達と日本語で話します。",
+        "furigana": "<ruby>友達<rt>ともだち</rt></ruby>と<ruby>日本語<rt>にほんご</rt></ruby>で<ruby>話<rt>はな</rt></ruby>します。",
+        "translation": { "en": "I speak in Japanese with my friend.", "hr": "Razgovaram s prijateljem na japanskom." }
+      },
+      "masu_neg": {
+        "japanese": "秘密は話しません。",
+        "furigana": "<ruby>秘密<rt>ひみつ</rt></ruby>は<ruby>話<rt>はな</rt></ruby>しません。",
+        "translation": { "en": "I don't speak about secrets.", "hr": "Ne pričam o tajnama." }
+      },
+      "masu_past": {
+        "japanese": "先生と話しました。",
+        "furigana": "<ruby>先生<rt>せんせい</rt></ruby>と<ruby>話<rt>はな</rt></ruby>しました。",
+        "translation": { "en": "I spoke with the teacher.", "hr": "Razgovarao sam s profesorom." }
+      },
+      "potential": {
+        "japanese": "英語と日本語が話せます。",
+        "furigana": "<ruby>英語<rt>えいご</rt></ruby>と<ruby>日本語<rt>にほんご</rt></ruby>が<ruby>話<rt>はな</rt></ruby>せます。",
+        "translation": { "en": "I can speak English and Japanese.", "hr": "Mogu govoriti engleski i japanski." }
+      }
+    },
+    "6": {
+      "masu": {
+        "japanese": "図書館で本を読みます。",
+        "furigana": "<ruby>図書館<rt>としょかん</rt></ruby>で<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みます。",
+        "translation": { "en": "I read books at the library.", "hr": "Čitam knjige u knjižnici." }
+      },
+      "masu_past": {
+        "japanese": "昨日の夜、新聞を読みました。",
+        "furigana": "<ruby>昨日<rt>きのう</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>、<ruby>新聞<rt>しんぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みました。",
+        "translation": { "en": "I read the newspaper last night.", "hr": "Sinoć sam čitao novine." }
+      },
+      "kudasai": {
+        "japanese": "三ページを読んでください。",
+        "furigana": "<ruby>三<rt>さん</rt></ruby>ページを<ruby>読<rt>よ</rt></ruby>んでください。",
+        "translation": { "en": "Please read page three.", "hr": "Molim vas pročitajte stranicu tri." }
+      },
+      "tai": {
+        "japanese": "面白い漫画を読みたいです。",
+        "furigana": "<ruby>面白<rt>おもしろ</rt></ruby>い<ruby>漫画<rt>まんが</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みたいです。",
+        "translation": { "en": "I want to read an interesting manga.", "hr": "Želim čitati zanimljiv manga strip." }
+      }
+    },
+    "7": {
+      "masu": {
+        "japanese": "毎日七時に起きます。",
+        "furigana": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>七時<rt>しちじ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きます。",
+        "translation": { "en": "I get up at seven o'clock every day.", "hr": "Budim se svaki dan u sedam sati." }
+      },
+      "masu_neg": {
+        "japanese": "日曜日は早く起きません。",
+        "furigana": "<ruby>日曜日<rt>にちようび</rt></ruby>は<ruby>早<rt>はや</rt></ruby>く<ruby>起<rt>お</rt></ruby>きません。",
+        "translation": { "en": "I do not get up early on Sundays.", "hr": "Nedjeljom ne ustajem rano." }
+      },
+      "masu_past": {
+        "japanese": "今朝八時に起きました。",
+        "furigana": "<ruby>今朝<rt>けさ</rt></ruby><ruby>八時<rt>はちじ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きました。",
+        "translation": { "en": "I woke up at eight this morning.", "hr": "Jutros sam se probudio u osam." }
+      }
+    },
+    "8": {
+      "masu": {
+        "japanese": "レストランで晩ごはんを食べます。",
+        "furigana": "レストランで<ruby>晩<rt>ばん</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べます。",
+        "translation": { "en": "I eat dinner at a restaurant.", "hr": "Jedem večeru u restoranu." }
+      },
+      "masu_neg": {
+        "japanese": "朝ごはんを食べません。",
+        "furigana": "<ruby>朝<rt>あさ</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べません。",
+        "translation": { "en": "I do not eat breakfast.", "hr": "Ne jedem doručak." }
+      },
+      "tai": {
+        "japanese": "美味しいラーメンを食べたいです。",
+        "furigana": "<ruby>美<rt>おい</rt></ruby>しいラーメンを<ruby>食<rt>た</rt></ruby>べたいです。",
+        "translation": { "en": "I want to eat delicious ramen.", "hr": "Želim jesti ukusan ramen." }
+      },
+      "potential_neg": {
+        "japanese": "辛い物が食べられません。",
+        "furigana": "<ruby>辛<rt>から</rt></ruby>い<ruby>物<rt>もの</rt></ruby>が<ruby>食<rt>た</rt></ruby>べられません。",
+        "translation": { "en": "I cannot eat spicy food.", "hr": "Ne mogu jesti ljutu hranu." }
+      }
+    },
+    "9": {
+      "masu": {
+        "japanese": "十一時に寝ます。",
+        "furigana": "<ruby>十一時<rt>じゅういちじ</rt></ruby>に<ruby>寝<rt>ね</rt></ruby>ます。",
+        "translation": { "en": "I go to sleep at eleven o'clock.", "hr": "Idem spavati u jedanaest sati." }
+      },
+      "masu_past": {
+        "japanese": "昨日は十二時に寝ました。",
+        "furigana": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>十二時<rt>じゅうにじ</rt></ruby>に<ruby>寝<rt>ね</rt></ruby>ました。",
+        "translation": { "en": "Yesterday I went to sleep at twelve o'clock.", "hr": "Jučer sam išao spavati u dvanaest sati." }
+      },
+      "tai": {
+        "japanese": "今すぐ寝たいです。",
+        "furigana": "<ruby>今<rt>いま</rt></ruby>すぐ<ruby>寝<rt>ね</rt></ruby>たいです。",
+        "translation": { "en": "I want to go to sleep right now.", "hr": "Želim ići spavati odmah." }
+      }
+    },
+    "10": {
+      "masu": {
+        "japanese": "週末に映画を見ます。",
+        "furigana": "<ruby>週末<rt>しゅうまつ</rt></ruby>に<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ます。",
+        "translation": { "en": "I watch movies on weekends.", "hr": "Gledam filme vikendom." }
+      },
+      "tai": {
+        "japanese": "新しいアニメを見たいです。",
+        "furigana": "<ruby>新<rt>あたら</rt></ruby>しいアニメを<ruby>見<rt>み</rt></ruby>たいです。",
+        "translation": { "en": "I want to watch new anime.", "hr": "Želim gledati novi anime." }
+      },
+      "masu_past": {
+        "japanese": "昨日面白いテレビを見ました。",
+        "furigana": "<ruby>昨日<rt>きのう</rt></ruby><ruby>面白<rt>おもしろ</rt></ruby>いテレビを<ruby>見<rt>み</rt></ruby>ました。",
+        "translation": { "en": "I watched interesting TV yesterday.", "hr": "Jučer sam gledao zanimljivu TV emisiju." }
+      }
+    },
+    "11": {
+      "masu": {
+        "japanese": "友達がうちに来ます。",
+        "furigana": "<ruby>友達<rt>ともだち</rt></ruby>がうちに<ruby>来<rt>き</rt></ruby>ます。",
+        "translation": { "en": "A friend is coming to my home.", "hr": "Prijatelj dolazi k meni kući." }
+      },
+      "te": {
+        "japanese": "ここに来て、一緒に遊びましょう。",
+        "furigana": "ここに<ruby>来<rt>き</rt></ruby>て、<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>遊<rt>あそ</rt></ruby>びましょう。",
+        "translation": { "en": "Come here and let's hang out together.", "hr": "Dođi ovamo i družimo se zajedno." }
+      },
+      "masu_past": {
+        "japanese": "先生がクラスに来ました。",
+        "furigana": "<ruby>先生<rt>せんせい</rt></ruby>がクラスに<ruby>来<rt>き</rt></ruby>ました。",
+        "translation": { "en": "The teacher came to class.", "hr": "Profesor je došao na sat." }
+      }
+    },
+    "12": {
+      "masu": {
+        "japanese": "今週末、宿題をします。",
+        "furigana": "<ruby>今週末<rt>こんしゅうまつ</rt></ruby>、<ruby>宿題<rt>しゅくだい</rt></ruby>をします。",
+        "translation": { "en": "I will do homework this weekend.", "hr": "Ovaj vikend radim domaću zadaću." }
+      },
+      "volitional": {
+        "japanese": "今夜パーティーをしよう！",
+        "furigana": "<ruby>今夜<rt>こんや</rt></ruby>パーティーをしよう！",
+        "translation": { "en": "Let's have a party tonight!", "hr": "Napravimo zabavu večeras!" }
+      },
+      "masu_past": {
+        "japanese": "昨日スポーツをしました。",
+        "furigana": "<ruby>昨日<rt>きのう</rt></ruby>スポーツをしました。",
+        "translation": { "en": "I played sports yesterday.", "hr": "Jučer sam se bavio sportom." }
+      }
+    },
+    "13": {
+      "masu": {
+        "japanese": "図書館で日本語を勉強します。",
+        "furigana": "<ruby>図書館<rt>としょかん</rt></ruby>で<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>します。",
+        "translation": { "en": "I study Japanese at the library.", "hr": "Učim japanski u knjižnici." }
+      },
+      "tai": {
+        "japanese": "もっと漢字を勉強したいです。",
+        "furigana": "もっと<ruby>漢字<rt>かんじ</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>したいです。",
+        "translation": { "en": "I want to study more kanji.", "hr": "Želim učiti više kanjija." }
+      },
+      "masu_past": {
+        "japanese": "昨日の夜二時間勉強しました。",
+        "furigana": "<ruby>昨日<rt>きのう</rt></ruby>の<ruby>夜<rt>よる</rt></ruby><ruby>二時間<rt>にじかん</rt></ruby><ruby>勉強<rt>べんきょう</rt></ruby>しました。",
+        "translation": { "en": "I studied for two hours last night.", "hr": "Sinoć sam učio dva sata." }
+      }
+    }
+  }

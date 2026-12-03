@@ -8,9 +8,9 @@ const PORT = process.env.PORT || 3000;
 
 app.use(cors());
 
-// Serve static assets under both root and subpath
-app.use('/', express.static(path.join(__dirname, 'public')));
-app.use('/kurutta-kotoba', express.static(path.join(__dirname, 'public')));
+// Serve static assets directly from root directory
+app.use('/', express.static(__dirname));
+app.use('/kurutta-kotoba', express.static(__dirname));
 
 // Jisho Proxy Handler
 const handleJishoProxy = (req, res) => {
@@ -20,7 +20,6 @@ const handleJishoProxy = (req, res) => {
   }
 
   const jishoUrl = `https://jisho.org/api/v1/search/words?keyword=${encodeURIComponent(keyword)}`;
-  console.log(`[Proxy] Fetching from Jisho: ${keyword}`);
 
   const options = {
     headers: {
@@ -51,15 +50,13 @@ const handleJishoProxy = (req, res) => {
   });
 };
 
-// Bind proxy endpoint to both root and subpath
 app.get('/api/jisho', handleJishoProxy);
 app.get('/kurutta-kotoba/api/jisho', handleJishoProxy);
 
-// Catch-all route to serve index.html
 app.get('*', (req, res) => {
-  res.sendFile(path.join(__dirname, 'public', 'index.html'));
+  res.sendFile(path.join(__dirname, 'index.html'));
 });
 
 app.listen(PORT, () => {
-  console.log(`Kurutta Kotoba server running at http://localhost:${PORT}`);
+  console.log(`Server running at http://localhost:${PORT}/kurutta-kotoba/`);
 });

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 340" width="320" height="340">
+  <defs>
+    <style>
+      .ink { stroke: #1E1E1E; stroke-width: 4.2; stroke-linecap: round; stroke-linejoin: round; }
+      .ink-med { stroke: #1E1E1E; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+      .body-fill { fill: #8BAEA9; }
+      .belly-fill { fill: #F8E5D6; }
+      .hair-fill { fill: #69C8EA; }
+      .yellow-fill { fill: #F5C748; }
+      .blush { fill: #E28578; opacity: 0.65; }
+    </style>
+  </defs>
+
+  
+  <path class="body-fill ink" d="M 162 48 C 114 48, 86 98, 80 166 C 74 232, 86 296, 164 296 C 206 296, 230 286, 240 272 L 252 268 C 244 260, 242 250, 242 238 C 248 190, 238 104, 210 66 C 198 52, 180 48, 162 48 Z" />
+
+  
+  <path class="belly-fill ink-med" d="M 162 166 C 122 166, 102 204, 106 254 C 109 284, 130 294, 162 294 C 194 294, 215 284, 218 254 C 222 204, 202 166, 162 166 Z" />
+
+  
+  <ellipse class="blush" cx="106" cy="140" rx="14" ry="8" />
+  <ellipse class="blush" cx="216" cy="140" rx="14" ry="8" />
+
+  
+  <g>
+    <circle cx="132" cy="114" r="17" fill="#FFFFFF" class="ink" />
+    <circle cx="135" cy="112" r="5.5" fill="#1E1E1E" />
+    <path class="ink-med" fill="none" d="M 116 94 Q 132 86 148 94" />
+
+    <circle cx="192" cy="114" r="18" fill="#FFFFFF" class="ink" />
+    <circle cx="189" cy="112" r="5.5" fill="#1E1E1E" />
+    <path class="ink-med" fill="none" d="M 178 90 Q 194 80 210 90" />
+  </g>
+
+  
+  <path class="yellow-fill ink" d="M 136 144 Q 162 124 186 144 Q 160 150 136 144 Z" />
+  <path class="yellow-fill ink" d="M 140 146 Q 162 158 182 146 Z" />
+
+  
+  <path d="M 226 108 C 226 108, 220 120, 220 125 C 220 129, 223 132, 226 132 C 229 132, 232 129, 232 125 C 232 120, 226 108, 226 108 Z" fill="#DDF3FC" class="ink-med" />
+
+  
+  <path class="hair-fill ink" d="M 148 40 C 128 40, 108 52, 98 64 L 108 66 C 104 76, 104 86, 108 92 C 116 80, 128 70, 140 64 C 144 76, 154 86, 168 88 C 168 82, 166 76, 164 70 C 178 82, 200 92, 224 88 C 218 82, 214 76, 212 70 L 222 68 C 210 52, 188 40, 168 40 C 162 34, 152 34, 148 40 Z" />
+
+  
+  <path class="body-fill ink" d="M 86 168 C 56 136, 62 76, 98 64 C 112 60, 120 72, 106 84 C 90 98, 86 128, 98 146" />
+  <path class="ink-med" fill="none" d="M 68 58 Q 78 48 92 50" />
+  <path class="ink-med" fill="none" d="M 62 68 Q 70 58 80 58" />
+
+  
+  <path class="body-fill ink" d="M 234 152 C 254 176, 258 214, 248 224 C 238 232, 230 206, 228 184" />
+
+  
+  <g fill="none" class="ink-med">
+    <path d="M 248 62 C 248 50, 266 50, 266 62 C 266 70, 257 71, 257 78" />
+    <circle cx="257" cy="86" r="1.8" fill="#1E1E1E" />
+
+    <path d="M 274 96 C 274 88, 288 88, 288 96 C 288 102, 281 103, 281 108" />
+    <circle cx="281" cy="114" r="1.4" fill="#1E1E1E" />
+  </g>
+
+  
+  <path class="yellow-fill ink" d="M 124 294 L 96 298 L 108 306 L 106 314 L 120 308 L 128 316 L 140 296 Z" />
+  <path class="yellow-fill ink" d="M 196 294 L 224 298 L 212 306 L 214 314 L 200 308 L 192 316 L 180 296 Z" />
+</svg>
