@@ -1,13 +1,11 @@
-[build]
-  functions = "kanji/api"
-
-# Redirect API requests to the serverless handler
+# Proxy frontend API requests to the Render backend server
 [[redirects]]
   from = "/api/*"
-  to = "/.netlify/functions/server/api/:splat"
+  to = "https://fluentry-kanji-api.onrender.com/api/:splat"
   status = 200
+  force = true
 
-# Redirect kanji app frontend requests
+# Route Kanji Sorter frontend files
 [[redirects]]
   from = "/kanji/*"
   to = "/kanji/src/:splat"

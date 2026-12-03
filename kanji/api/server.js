@@ -58,12 +58,9 @@ app.get('/api/difficulty/:kanji', async (req, res) => {
   }
 });
 
-// Keep local listening if executed directly, but export serverless handler for Netlify
-if (process.env.NODE_ENV !== 'production') {
-  const PORT = process.env.PORT || 3000;
-  app.listen(PORT, () => {
-    console.log(`Fluentry Expert Engine running locally at http://localhost:${PORT}`);
-  });
-}
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => {
+  console.log(`Fluentry Expert Engine running at http://localhost:${PORT}`);
+});
 
 module.exports.handler = serverless(app); // <--- 2. Add this export
