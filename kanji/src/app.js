@@ -1,7 +1,19 @@
 // src/app.js
 
+const API_BASE_URL = ''; // Set to 'https://fluentry-kanji-api.onrender.com' to bypass Netlify proxy timeouts
+
 let currentLessonsData = [];
 let textbookMetadataMap = {};
+
+async function fetchApi(endpointPath) {
+  const url = `${API_BASE_URL}${endpointPath}`;
+  const res = await fetch(url);
+  if (!res.ok) {
+    const text = await res.text().catch(() => '');
+    throw new Error(`HTTP ${res.status} from ${endpointPath}${text ? `: ${text.slice(0, 120)}` : ''}`);
+  }
+  return res.json();
+}
 
 document.addEventListener('DOMContentLoaded', () => {
   loadTextbooks();
@@ -31,8 +43,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 async function loadTextbooks() {
   try {
-    const res = await fetch('/api/textbooks');
-    const data = await res.json();
+    const data = await fetchApi('/api/textbooks');
     if (data.success && data.textbooks) {
       textbookMetadataMap = data.textbooks;
       const select = document.getElementById('textbookSelect');
@@ -136,8 +147,7 @@ async function loadLessons() {
   params.append('wUtil', wUtil);
 
   try {
-    const res = await fetch(`/api/lessons?${params.toString()}`);
-    const data = await res.json();
+    const data = await fetchApi(`/api/lessons?${params.toString()}`);
 
     if (!data.success) throw new Error(data.error);
 
@@ -151,8 +161,6 @@ async function loadLessons() {
   }
 }
 
-
-// src/app.js - inside renderLessons(lessons, container)
 function renderLessons(lessons, container) {
   container.innerHTML = '';
 
@@ -210,8 +218,6 @@ function renderLessons(lessons, container) {
   });
 }
 
-
-
 async function inspectKanji(kanji) {
   const display = document.getElementById('selected-display');
   if (display) display.textContent = kanji;
@@ -222,8 +228,7 @@ async function inspectKanji(kanji) {
   body.innerHTML = '<div class="empty-msg">Loading character details...</div>';
 
   try {
-    const res = await fetch(`/api/difficulty/${encodeURIComponent(kanji)}`);
-    const data = await res.json();
+    const data = await fetchApi(`/api/difficulty/${encodeURIComponent(kanji)}`);
 
     if (!data.success || !data.data) {
       body.innerHTML = `<div class="empty-msg">No metadata found for ${kanji}.</div>`;
@@ -236,7 +241,7 @@ async function inspectKanji(kanji) {
 
     let compsHTML = 'None (Foundational Primitive)';
     if (validComponents.length > 0) {
-      compsHTML = validComponents.map(comp => 
+      compsHTML = validComponents.map(comp =>
         `<span class="badge interactive-comp" title="Click to inspect ${comp}">${comp}</span>`
       ).join('');
     }
@@ -250,28 +255,28 @@ async function inspectKanji(kanji) {
       }
     });
 
-    const readingBadge = (reading, bg, fg) => 
+    const readingBadge = (reading, bg, fg) =>
       `<span style="background:${bg}; color:${fg}; padding:2px 8px; border-radius:4px; font-weight:600; margin-right:4px; margin-bottom:4px; display:inline-block; font-size:0.85rem;">${reading}</span>`;
 
     let readingsFormatted = '';
 
     if (groupedReadings.on.length > 0) {
-      readingsFormatted += `<div style="margin-bottom:0.4rem;"><strong style="color:#4f46e5; font-size:0.75rem; text-transform:uppercase; display:block; margin-bottom:2px;">On Readings:</strong>` + 
+      readingsFormatted += `<div style="margin-bottom:0.4rem;"><strong style="color:#4f46e5; font-size:0.75rem; text-transform:uppercase; display:block; margin-bottom:2px;">On Readings:</strong>` +
         groupedReadings.on.map(r => readingBadge(r, '#e0e7ff', '#3730a3')).join('') + `</div>`;
     }
 
     if (groupedReadings.kun.length > 0) {
-      readingsFormatted += `<div style="margin-bottom:0.4rem;"><strong style="color:#059669; font-size:0.75rem; text-transform:uppercase; display:block; margin-bottom:2px;">Kun Readings:</strong>` + 
+      readingsFormatted += `<div style="margin-bottom:0.4rem;"><strong style="color:#059669; font-size:0.75rem; text-transform:uppercase; display:block; margin-bottom:2px;">Kun Readings:</strong>` +
         groupedReadings.kun.map(r => readingBadge(r, '#d1fae5', '#065f46')).join('') + `</div>`;
     }
 
     if (groupedReadings.beyondJoyo.length > 0) {
-      readingsFormatted += `<div style="margin-bottom:0.4rem;"><strong style="color:#d97706; font-size:0.75rem; text-transform:uppercase; display:block; margin-bottom:2px;">Beyond Jōyō:</strong>` + 
+      readingsFormatted += `<div style="margin-bottom:0.4rem;"><strong style="color:#d97706; font-size:0.75rem; text-transform:uppercase; display:block; margin-bottom:2px;">Beyond Jōyō:</strong>` +
         groupedReadings.beyondJoyo.map(r => readingBadge(r, '#fef3c7', '#92400e')).join('') + `</div>`;
     }
 
     if (groupedReadings.nanori.length > 0) {
-      readingsFormatted += `<div><strong style="color:#6b7280; font-size:0.75rem; text-transform:uppercase; display:block; margin-bottom:2px;">Nanori (Name Readings):</strong>` + 
+      readingsFormatted += `<div><strong style="color:#6b7280; font-size:0.75rem; text-transform:uppercase; display:block; margin-bottom:2px;">Nanori (Name Readings):</strong>` +
         groupedReadings.nanori.map(r => readingBadge(r, '#f3f4f6', '#374151')).join('') + `</div>`;
     }
 
@@ -289,7 +294,7 @@ async function inspectKanji(kanji) {
       : `<span style="background:#fee2e2; color:#991b1b; padding:2px 8px; border-radius:4px; font-weight:bold; font-size:0.8rem;">Non-Jōyō (表外)</span>`;
 
     const jlptLabel = rawMetrics.jlpt ? `N${rawMetrics.jlpt}` : 'N/A';
-    
+
     let gradeLabel = 'N/A';
     if (rawMetrics.grade >= 1 && rawMetrics.grade <= 6) {
       gradeLabel = `Elementary Grade ${rawMetrics.grade}`;

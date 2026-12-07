@@ -1,7 +1,7 @@
 const express = require('express');
 const cors = require('cors');
 const path = require('path');
-const serverless = require('serverless-http'); // <--- 1. Add this import
+const serverless = require('serverless-http');
 const { generateAdaptiveSequence, generatePacedLessons, getAvailableTextbooks } = require('./services/expertService');
 const { calculateKanjiDifficulty } = require('./services/scoreService');
 
@@ -15,11 +15,12 @@ app.use(express.static(path.join(__dirname, '../src')));
 app.get('/api/sequence', async (req, res) => {
   try {
     const { jlpt, maxStrokes, textbook, knownLevel, excludeTextbook, excludeChapter, knownKanji, wStruct, wCog, wUtil } = req.query;
-    const sequence = await generateAdaptiveSequence({ 
-      jlpt, maxStrokes, textbook, knownLevel, excludeTextbook, excludeChapter, knownKanji, wStruct, wCog, wUtil 
+    const sequence = await generateAdaptiveSequence({
+      jlpt, maxStrokes, textbook, knownLevel, excludeTextbook, excludeChapter, knownKanji, wStruct, wCog, wUtil
     });
     res.json({ success: true, count: sequence.length, sequence });
   } catch (err) {
+    console.error('[GET /api/sequence]', err);
     res.status(500).json({ success: false, error: err.message || String(err) });
   }
 });
@@ -28,11 +29,12 @@ app.get('/api/sequence', async (req, res) => {
 app.get('/api/lessons', async (req, res) => {
   try {
     const { lessonSize, jlpt, maxStrokes, textbook, knownLevel, excludeTextbook, excludeChapter, knownKanji, wStruct, wCog, wUtil } = req.query;
-    const result = await generatePacedLessons({ 
-      lessonSize, jlpt, maxStrokes, textbook, knownLevel, excludeTextbook, excludeChapter, knownKanji, wStruct, wCog, wUtil 
+    const result = await generatePacedLessons({
+      lessonSize, jlpt, maxStrokes, textbook, knownLevel, excludeTextbook, excludeChapter, knownKanji, wStruct, wCog, wUtil
     });
     res.json({ success: true, ...result });
   } catch (err) {
+    console.error('[GET /api/lessons]', err);
     res.status(500).json({ success: false, error: err.message || String(err) });
   }
 });
@@ -43,6 +45,7 @@ app.get('/api/textbooks', (req, res) => {
     const textbooks = getAvailableTextbooks();
     res.json({ success: true, textbooks });
   } catch (err) {
+    console.error('[GET /api/textbooks]', err);
     res.status(500).json({ success: false, error: err.message });
   }
 });
@@ -54,13 +57,17 @@ app.get('/api/difficulty/:kanji', async (req, res) => {
     if (!data) return res.status(404).json({ success: false, message: 'Kanji not found' });
     res.json({ success: true, data });
   } catch (err) {
+    console.error('[GET /api/difficulty/:kanji]', err);
     res.status(500).json({ success: false, error: err.message });
   }
 });
 
 const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => {
-  console.log(`Fluentry Expert Engine running at http://localhost:${PORT}`);
-});
+if (require.main === module) {
+  app.listen(PORT, '0.0.0.0', () => {
+    console.log(`Fluentry Expert Engine running on port ${PORT}`);
+  });
+}
 
-module.exports.handler = serverless(app); // <--- 2. Add this export
+module.exports = app;
+module.exports.handler = serverless(app);
